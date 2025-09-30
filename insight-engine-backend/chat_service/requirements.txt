@@ -1,0 +1,12 @@
+# AI & LangChain Dependencies
+langchain
+langchain-community
+langchain-openai
+langgraph
+langchain-chroma
+
+# Service Dependencies
+pika
+redis
+fastapi
+uvicorn[standard]

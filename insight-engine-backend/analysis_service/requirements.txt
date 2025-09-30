@@ -1,0 +1,12 @@
+# AI & LangChain Dependencies
+langchain
+langchain-community
+langchain-openai
+langgraph
+chromadb-client
+
+# Service Dependencies
+pika
+redis
+fastapi
+uvicorn[standard]
